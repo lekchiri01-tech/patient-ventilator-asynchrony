@@ -1,0 +1,98 @@
+{
+  "summary": {
+    "split": "cycle",
+    "epochs": 10,
+    "n_cycles": 63857,
+    "mean": {
+      "accuracy": 0.9576417162543063,
+      "majority_baseline": 0.7218916379580332,
+      "macro_f1": 0.9479510133050766,
+      "None/precision": 0.9788149619331348,
+      "None/recall": 0.9621475054229935,
+      "None/f1-score": 0.9704096701854181,
+      "Premature/precision": 0.9059045564842275,
+      "Premature/recall": 0.9459459459459459,
+      "Premature/f1-score": 0.9254923564247349
+    },
+    "std": {
+      "accuracy": 0.0,
+      "majority_baseline": 0.0,
+      "macro_f1": 0.0,
+      "None/precision": 0.0,
+      "None/recall": 0.0,
+      "None/f1-score": 0.0,
+      "Premature/precision": 0.0,
+      "Premature/recall": 0.0,
+      "Premature/f1-score": 0.0
+    }
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "accuracy": 0.9576417162543063,
+      "majority_baseline": 0.7218916379580332,
+      "report": {
+        "None": {
+          "precision": 0.9788149619331348,
+          "recall": 0.9621475054229935,
+          "f1-score": 0.9704096701854181,
+          "support": 9220.0
+        },
+        "Premature": {
+          "precision": 0.9059045564842275,
+          "recall": 0.9459459459459459,
+          "f1-score": 0.9254923564247349,
+          "support": 3552.0
+        },
+        "Delayed": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "accuracy": 0.9576417162543063,
+        "macro avg": {
+          "precision": 0.6282398394724541,
+          "recall": 0.6360311504563132,
+          "f1-score": 0.6319673422033844,
+          "support": 12772.0
+        },
+        "weighted avg": {
+          "precision": 0.9585379684979235,
+          "recall": 0.9576417162543063,
+          "f1-score": 0.9579177896281094,
+          "support": 12772.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8871,
+          349,
+          0
+        ],
+        [
+          192,
+          3360,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "losses": [
+        0.4310712607666227,
+        0.3042146937478087,
+        0.22121114365693068,
+        0.16877689359515827,
+        0.15080298284728477,
+        0.1359245073711311,
+        0.1314110500569754,
+        0.1271864278035072,
+        0.11992427805135823,
+        0.11931614433484056
+      ]
+    }
+  ]
+}
